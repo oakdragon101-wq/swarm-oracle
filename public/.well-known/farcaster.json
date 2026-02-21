@@ -1,0 +1,15 @@
+{
+  "accountAssociation": {
+    "header": "TODO_SIGN_WITH_FARCASTER_ACCOUNT",
+    "payload": "TODO",
+    "signature": "TODO"
+  },
+  "miniapp": {
+    "version": "1",
+    "name": "Swarm Oracle",
+    "iconUrl": "https://swarm-oracle.vercel.app/icon.png",
+    "homeUrl": "https://swarm-oracle.vercel.app",
+    "splashBackgroundColor": "#0a0a0f",
+    "webhookUrl": "https://swarm-oracle.vercel.app/api/webhook"
+  }
+}
